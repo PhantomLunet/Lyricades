@@ -1,0 +1,138 @@
+import type { Song } from "./types"
+
+function yt(query: string) {
+  return `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`
+}
+
+// A starter catalog of widely-known songs. Hints are short, non-lyric
+// descriptions to help the performer plan their gestures.
+export const DEFAULT_SONGS: Song[] = [
+  {
+    id: "s1",
+    title: "Happy",
+    artist: "Pharrell Williams",
+    difficulty: "easy",
+    hint: "Clap along and act like happiness is the truth.",
+    youtubeUrl: yt("Pharrell Williams Happy"),
+  },
+  {
+    id: "s2",
+    title: "Rolling in the Deep",
+    artist: "Adele",
+    difficulty: "medium",
+    hint: "Fire, a beating heart, and deep water.",
+    youtubeUrl: yt("Adele Rolling in the Deep"),
+  },
+  {
+    id: "s3",
+    title: "Uptown Funk",
+    artist: "Mark Ronson ft. Bruno Mars",
+    difficulty: "easy",
+    hint: "Strut, style, and dancing in the street.",
+    youtubeUrl: yt("Mark Ronson Uptown Funk"),
+  },
+  {
+    id: "s4",
+    title: "Bohemian Rhapsody",
+    artist: "Queen",
+    difficulty: "hard",
+    hint: "Silhouettes, thunderbolts, and dramatic opera.",
+    youtubeUrl: yt("Queen Bohemian Rhapsody"),
+  },
+  {
+    id: "s5",
+    title: "Shake It Off",
+    artist: "Taylor Swift",
+    difficulty: "easy",
+    hint: "Ignore the haters and just keep shaking.",
+    youtubeUrl: yt("Taylor Swift Shake It Off"),
+  },
+  {
+    id: "s6",
+    title: "Billie Jean",
+    artist: "Michael Jackson",
+    difficulty: "medium",
+    hint: "A moonwalk and a lit-up dance floor.",
+    youtubeUrl: yt("Michael Jackson Billie Jean"),
+  },
+  {
+    id: "s7",
+    title: "Someone Like You",
+    artist: "Adele",
+    difficulty: "medium",
+    hint: "Longing, a knock at the door, and letting go.",
+    youtubeUrl: yt("Adele Someone Like You"),
+  },
+  {
+    id: "s8",
+    title: "Bad Guy",
+    artist: "Billie Eilish",
+    difficulty: "medium",
+    hint: "A sneaky, whispering troublemaker.",
+    youtubeUrl: yt("Billie Eilish Bad Guy"),
+  },
+  {
+    id: "s9",
+    title: "Sweet Child O' Mine",
+    artist: "Guns N' Roses",
+    difficulty: "hard",
+    hint: "Air guitar, long hair, and a warm smile.",
+    youtubeUrl: yt("Guns N Roses Sweet Child O Mine"),
+  },
+  {
+    id: "s10",
+    title: "Dancing Queen",
+    artist: "ABBA",
+    difficulty: "easy",
+    hint: "Seventeen, having the time of your life on the dance floor.",
+    youtubeUrl: yt("ABBA Dancing Queen"),
+  },
+  {
+    id: "s11",
+    title: "Levitating",
+    artist: "Dua Lipa",
+    difficulty: "medium",
+    hint: "Floating, stars, and a disco groove.",
+    youtubeUrl: yt("Dua Lipa Levitating"),
+  },
+  {
+    id: "s12",
+    title: "Wonderwall",
+    artist: "Oasis",
+    difficulty: "medium",
+    hint: "A winding road and someone who saves you.",
+    youtubeUrl: yt("Oasis Wonderwall"),
+  },
+  {
+    id: "s13",
+    title: "Toxic",
+    artist: "Britney Spears",
+    difficulty: "hard",
+    hint: "Danger, a poisonous taste, spinning out of control.",
+    youtubeUrl: yt("Britney Spears Toxic"),
+  },
+  {
+    id: "s14",
+    title: "Don't Stop Believin'",
+    artist: "Journey",
+    difficulty: "medium",
+    hint: "A small-town kid on a midnight train going anywhere.",
+    youtubeUrl: yt("Journey Don't Stop Believin"),
+  },
+  {
+    id: "s15",
+    title: "Blinding Lights",
+    artist: "The Weeknd",
+    difficulty: "medium",
+    hint: "Neon city lights and driving fast at night.",
+    youtubeUrl: yt("The Weeknd Blinding Lights"),
+  },
+  {
+    id: "s16",
+    title: "Old Town Road",
+    artist: "Lil Nas X",
+    difficulty: "easy",
+    hint: "Riding a horse down a dusty country road.",
+    youtubeUrl: yt("Lil Nas X Old Town Road"),
+  },
+]
